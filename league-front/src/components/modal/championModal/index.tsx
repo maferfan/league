@@ -1,5 +1,5 @@
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "@/components/ui/dialog";
-import { useYoutubeSpotlight } from "@/hooks/useYoutube";
+import { useYoutubeSpotlight } from "@/hooks/queries/useYoutube";
 import type { champions } from "@/interfaces/Champions";
 
 interface ChampionModalProps {
@@ -12,7 +12,6 @@ interface ChampionModalProps {
 export const ChampionModal = ({ champion, isOpen, onOpenChange, version }: ChampionModalProps) => {
     const {videoUrl} = useYoutubeSpotlight(champion?.name)
   if (!champion) return null;
-
   return (
     <Dialog open={isOpen} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-4xl w-full bg-[linear-gradient(160deg,hsl(220_30%_12%),hsl(220_30%_12%),hsl(45_95%_65%))]  border border-card-border shadow-modal animate-scale-in">
@@ -62,7 +61,7 @@ export const ChampionModal = ({ champion, isOpen, onOpenChange, version }: Champ
               </p>
             </div>
 
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {/* <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
               <div className="p-4 bg-gradient-card rounded-lg border border-card-border text-center">
                 <div className="text-2xl font-bold text-primary">Q</div>
                 <div className="text-xs ">Habilidade</div>
@@ -79,7 +78,7 @@ export const ChampionModal = ({ champion, isOpen, onOpenChange, version }: Champ
                 <div className="text-2xl font-bold text-primary-glow">R</div>
                 <div className="text-xs ">Ultimate</div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
       </DialogContent>

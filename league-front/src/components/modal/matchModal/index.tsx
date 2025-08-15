@@ -1,6 +1,6 @@
 import { Dialog, DialogContent, DialogHeader } from "@/components/ui/dialog";
-import { useIAMatchup } from "@/hooks/useIA";
-import { useItems } from "@/hooks/useItems";
+import { useIAMatchup } from "@/hooks/queries/useIA";
+import { useItems } from "@/hooks/queries/useItems";
 import { DialogTitle } from "@radix-ui/react-dialog";
 import { X } from "lucide-react";
 import { useEffect, useMemo } from "react";
